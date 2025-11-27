@@ -1,0 +1,196 @@
+/* IMPOSTAZIONI GENERALI */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=TASA+Orbiter:wght@400..800&display=swap");
+body {
+  font-family: "TASA Orbiter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-size: 30px;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  margin: 50px;
+  padding: 50px;
+  background: linear-gradient(180deg, #009ec2, #006588);
+  max-width: 600px;
+  margin-inline: auto;
+  box-shadow: 0px 0px 15px 1px #333333;
+}
+
+#sottotitolo {
+  color: white;
+  font-weight: 600;
+}
+
+#tasti-header p a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* MAIN */
+main {
+  background-color: rgb(255, 255, 255);
+
+  margin: 50px;
+  padding: 50px;
+  max-width: 600px;
+  margin-inline: auto;
+  box-shadow: 0px 0px 15px 1px #333333;
+}
+/* ELEMENTI NEL MAIN - ARTICLE */
+
+#sottotitolo-2 {
+  color: grey;
+  font-size: 20px;
+}
+
+span {
+  color: brown;
+  font-weight: 600;
+}
+
+.special-tags {
+  background-color: #d6d6d6;
+  color: black;
+  padding: 3px;
+  border-radius: 10px;
+  line-height: 50px;
+}
+
+/* TABELLE */
+table {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: space-around;
+  flex-direction: column;
+  width: 100%;
+}
+
+caption {
+  font-style: oblique;
+  font-weight: 500;
+}
+
+th,
+td {
+  padding: 20px;
+}
+
+th {
+  background-color: rgb(87, 96, 222);
+}
+
+thead tr th {
+  color: white;
+}
+.riga-grigia {
+  background-color: #f0f0f0;
+}
+
+tbody {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.prima {
+  width: 72.969px;
+  text-align: center;
+}
+
+.seconda {
+  width: 161.875px;
+  text-align: center;
+}
+
+.ultima {
+  width: 267.859px;
+  text-align: center;
+}
+
+#iframe {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 20px;
+}
+
+/* FORM */
+
+form {
+  background-color: #d6d6d6;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 30px 0;
+}
+
+#correlati {
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+#sezione-form form p {
+  text-align: center;
+}
+
+input,
+button {
+  padding: 10px 20px;
+  font-size: 26px;
+  border: none;
+}
+
+input {
+  border: none;
+  border-bottom-style: dotted;
+  border-bottom-width: 4px;
+}
+
+button {
+  background-color: rgb(87, 96, 222);
+  color: white;
+}
+/* ELEMENTI NELL' ASIDE */
+
+.articoli {
+  background-color: #d6d6d6;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: left;
+  margin: 30px 0;
+}
+
+.articoli a h3,
+.articoli p {
+  margin: 8px 0;
+}
+
+.data {
+  text-align: right;
+  font-size: 26px;
+}
+
+.articoli a {
+  color: rgb(62, 162, 180);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  margin: 50px;
+  padding: 50px;
+  background: linear-gradient(180deg, #026980, #00232f);
+  max-width: 600px;
+  margin-inline: auto;
+  box-shadow: 0px 0px 15px 1px #333333;
+  color: white;
+}
+
+footer p a {
+  color: rgb(235, 6, 235);
+}
